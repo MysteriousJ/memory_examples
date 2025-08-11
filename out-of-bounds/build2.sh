@@ -1,0 +1,1 @@
+clang -g -fsanitize=address oob.cpp -o oob

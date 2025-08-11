@@ -1,0 +1,1 @@
+clang-19 -g -fsanitize=leak leak.cpp -o leak

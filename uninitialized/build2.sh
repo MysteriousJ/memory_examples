@@ -1,0 +1,1 @@
+clang-19 -g -Wall -fsanitize=memory uninit.cpp -o uninit

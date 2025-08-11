@@ -1,0 +1,1 @@
+clang -g -fsanitize=address dangling.cpp -o dangling
